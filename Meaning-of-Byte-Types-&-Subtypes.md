@@ -1,4 +1,4 @@
-# Overview   
+# Packet Types  
 These are the types of message the PowerLinc Modem will output   
    
 ## Commands Sent from an IM to the Host   
@@ -33,4 +33,30 @@ These are the types of message the PowerLinc Modem will output
 0x70: SetNAKMessageByte   
 0x71: SetACKMessageTwoBytes   
 0x72: RFSleep   
-0x73: GetIMConfiguration   
+0x73: GetIMConfiguration  
+
+# Packet Subtypes
+0x00: DirectMessage   
+0x01: ACKofDirectMessage   
+0x02: GroupCleanupDirectMessage   
+0x03: ACKofGroupCleanupDirectMessage   
+0x04: BroadcastMessage   
+0x05: NAKofDirectMessage   
+0x06: GroupBroadcastMessage   
+0x07: NAKofGroupCleanupDirectMessage   
+
+# IM Button Event Types
+## Set Button
+0x02: SetButtonTapped   
+0x03: SetButtonHeld   
+0x04: SetButtonReleasedAfterHold   
+
+## Button 2
+0x12: Button2Tapped   
+0x13: Button2Held   
+0x14: Button2ReleasedAfterHold   
+
+## Button 3
+0x22: Button3Tapped   
+0x23: Button3Held   
+0x24: Button3ReleasedAfterHold    
