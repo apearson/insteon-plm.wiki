@@ -38,3 +38,6 @@ async function main(){
 main();
 ```
 
+## Insteon Resources
+[The Madreporite Nexus: Insteon Programming](http://www.madreporite.com/insteon/insteon.html)
+
