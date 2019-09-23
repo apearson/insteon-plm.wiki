@@ -35,7 +35,7 @@ These are the types of message the PowerLinc Modem will output
 0x72: RF Sleep   
 0x73: Get IM Configuration  
 
-# Packet Subtypes
+# Packet Subtypes (0x50 & 0x51)
 0x00: Direct Message   
 0x01: ACK of Direct Message   
 0x02: Group Cleanup Direct Message   
