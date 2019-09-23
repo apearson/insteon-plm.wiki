@@ -2,61 +2,61 @@
 These are the types of message the PowerLinc Modem will output   
    
 ## Commands Sent from an IM to the Host   
-0x15: ModemNotReady   
-0x50: StandardMessageReceived   
-0x51: ExtendedMessageReceived   
-0x52: X10Received   
-0x53: AllLinkingCompleted   
-0x54: ButtonEventReport   
-0x55: UserResetDetected   
-0x56: AllLinkCleanupFailureReport   
-0x57: AllLinkRecordResponse   
-0x58: AllLinkCleanupStatusReport   
+0x15: Modem Not Ready   
+0x50: Standard Message Received   
+0x51: Extended Message Received   
+0x52: X10 Received   
+0x53: All Linking Completed   
+0x54: Button Event Report   
+0x55: User Reset Detected   
+0x56: All Link Cleanup Failure Report   
+0x57: All Link Record Response   
+0x58: All Link Cleanup Status Report   
    
 ## Commands Sent from the Host to an IM   
-0x60: GetIMInfo   
-0x61: SendAllLinkCommand   
-0x62: SendInsteonMessage   
-0x63: SendX10   
-0x64: StartAllLinking   
-0x65: CancelAllLinking   
-0x66: SetHostDeviceCategory   
-0x67: ResetIM   
-0x68: SetACKMessageByte   
-0x69: GetFirstAllLinkRecord   
-0x6A: GetNextAllLinkRecord   
-0x6B: SetIMConfiguration   
-0x6C: GetAllLinkRecordForSender   
-0x6D: LEDOn   
-0x6E: LEDOff   
-0x6F: ManageAllLinkRecord   
-0x70: SetNAKMessageByte   
-0x71: SetACKMessageTwoBytes   
-0x72: RFSleep   
-0x73: GetIMConfiguration  
+0x60: Get IM Info   
+0x61: Send All Link Command   
+0x62: Send Insteon Message   
+0x63: Send X10   
+0x64: Start All Linking   
+0x65: Cancel All Linking   
+0x66: Set Host Device Category   
+0x67: Reset IM   
+0x68: Set ACK Message Byte   
+0x69: Get First All Link Record   
+0x6A: Get Next All Link Record   
+0x6B: Set IM Configuration   
+0x6C: Get All Link Record for Sender   
+0x6D: LED On   
+0x6E: LED Off   
+0x6F: Manage All Link Record   
+0x70: Set NAK Message Byte   
+0x71: Set ACK Message Two Bytes   
+0x72: RF Sleep   
+0x73: Get IM Configuration  
 
 # Packet Subtypes
-0x00: DirectMessage   
-0x01: ACKofDirectMessage   
-0x02: GroupCleanupDirectMessage   
-0x03: ACKofGroupCleanupDirectMessage   
-0x04: BroadcastMessage   
-0x05: NAKofDirectMessage   
-0x06: GroupBroadcastMessage   
-0x07: NAKofGroupCleanupDirectMessage   
+0x00: Direct Message   
+0x01: ACK of Direct Message   
+0x02: Group Cleanup Direct Message   
+0x03: ACK of Group Cleanup Direct Message   
+0x04: Broadcast Message   
+0x05: NAK of Direct Message   
+0x06: Group Broadcast Message   
+0x07: NAK of Group Cleanup Direct Message   
 
 # IM Button Event Types
 ## Set Button
-0x02: SetButtonTapped   
-0x03: SetButtonHeld   
-0x04: SetButtonReleasedAfterHold   
+0x02: Set Button Tapped   
+0x03: Set Button Held   
+0x04: Set Button Released After Hold   
 
 ## Button 2
-0x12: Button2Tapped   
-0x13: Button2Held   
-0x14: Button2ReleasedAfterHold   
+0x12: Button 2 Tapped   
+0x13: Button 2 Held   
+0x14: Button 2 Released After Hold   
 
 ## Button 3
-0x22: Button3Tapped   
-0x23: Button3Held   
-0x24: Button3ReleasedAfterHold    
+0x22: Button 3 Tapped   
+0x23: Button 3 Held   
+0x24: Button 3 Released After Hold    
