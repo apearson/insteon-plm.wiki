@@ -1,7 +1,7 @@
-# Packet Types  
+# Types
 These are the types of message the PowerLinc Modem will output   
    
-## Commands Sent from an IM to the Host   
+## IM -> Host Commands 
 0x15: Modem Not Ready   
 0x50: Standard Message Received   
 0x51: Extended Message Received   
@@ -13,7 +13,7 @@ These are the types of message the PowerLinc Modem will output
 0x57: All Link Record Response   
 0x58: All Link Cleanup Status Report   
    
-## Commands Sent from the Host to an IM   
+## Host -> IM Commands
 0x60: Get IM Info   
 0x61: Send All Link Command   
 0x62: Send Insteon Message   
@@ -35,7 +35,7 @@ These are the types of message the PowerLinc Modem will output
 0x72: RF Sleep   
 0x73: Get IM Configuration  
 
-# Packet Subtypes (0x50 & 0x51)
+# Subtypes (0x50 & 0x51)
 0x00: Direct Message   
 0x01: ACK of Direct Message   
 0x02: Group Cleanup Direct Message   
@@ -45,7 +45,7 @@ These are the types of message the PowerLinc Modem will output
 0x06: Group Broadcast Message   
 0x07: NAK of Group Cleanup Direct Message   
 
-# IM Button Event Types
+# IM Button Events
 ## Set Button
 0x02: Set Button Tapped   
 0x03: Set Button Held   
