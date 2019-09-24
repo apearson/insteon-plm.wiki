@@ -1,2 +1,7 @@
 * [Home](Home)
 * [Meaning of Byte Types & Subtypes](Meaning-of-Byte-Types-&-Subtypes)
+  * [Types](Meaning-of-Byte-Types-&-Subtypes#packet-types)
+    * [IM -> Host Commands](Meaning-of-Byte-Types-&-Subtypes#commands-sent-from-an-im-to-the-host)   
+    * [Host -> IM Commands](Meaning-of-Byte-Types-&-Subtypes#commands-sent-from-the-host-to-an-im)
+  * [Subtypes](Meaning-of-Byte-Types-&-Subtypes#packet-subtypes-0x50--0x51)
+  * [IM Button Events](https://github.com/apearson/insteon-plm/wiki/Meaning-of-Byte-Types-&-Subtypes#im-button-event-types)
