@@ -51,24 +51,18 @@ These are the types of message the PowerLinc Modem will output
 | 0x06 | Group Broadcast Message                |
 | 0x07 | NAK of Group Cleanup Direct Message    |
 
-# IM Button Events
+# IM Button Events (0x54)
+These packets are sent when a button on the modem is pressed.
+
 ## Set Button
 | Byte | Meaning                        |
 |------|--------------------------------|
 | 0x02 | Set Button Tapped              |
 | 0x03 | Set Button Held                |
 | 0x04 | Set Button Released After Hold |
-
-## Button 2
-| Byte | Meaning                      |
-|------|------------------------------|
-| 0x12 | Button 2 Tapped              |
-| 0x13 | Button 2 Held                |
-| 0x14 | Button 2 Released After Hold |
-
-## Button 3
-| Byte | Meaning                      |
-|------|------------------------------|
-| 0x22 | Button 3 Tapped              |
-| 0x23 | Button 3 Held                |
-| 0x24 | Button 3 Released After Hold |
+| 0x12 | Button 2 Tapped                |
+| 0x13 | Button 2 Held                  |
+| 0x14 | Button 2 Released After Hold   |
+| 0x22 | Button 3 Tapped                |
+| 0x23 | Button 3 Held                  |
+| 0x24 | Button 3 Released After Hold   |
