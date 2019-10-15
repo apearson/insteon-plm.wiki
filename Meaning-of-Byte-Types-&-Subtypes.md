@@ -44,12 +44,13 @@ These are the types of message the PowerLinc Modem will output
 |------|----------------------------------------|
 | 0x00 | Direct Message                         |
 | 0x01 | ACK of Direct Message                  |
-| 0x02 | Group Cleanup Direct Message           |
-| 0x03 | ACK of Group Cleanup Direct Message    |
-| 0x04 | Broadcast Message                      |
 | 0x05 | NAK of Direct Message                  |
+|      |                                        |
+| 0x04 | Broadcast Message                      |
 | 0x06 | Group Broadcast Message                |
+| 0x02 | Group Cleanup Direct Message           |
 | 0x07 | NAK of Group Cleanup Direct Message    |
+| 0x03 | ACK of Group Cleanup Direct Message    |
 
 # IM Button Events (0x54)
 These packets are sent when a button on the modem is pressed.
@@ -60,9 +61,11 @@ These packets are sent when a button on the modem is pressed.
 | 0x02 | Set Button Tapped              |
 | 0x03 | Set Button Held                |
 | 0x04 | Set Button Released After Hold |
+|      |                                |
 | 0x12 | Button 2 Tapped                |
 | 0x13 | Button 2 Held                  |
 | 0x14 | Button 2 Released After Hold   |
+|      |                                |
 | 0x22 | Button 3 Tapped                |
 | 0x23 | Button 3 Held                  |
 | 0x24 | Button 3 Released After Hold   |
