@@ -1,0 +1,26 @@
+| Cat  | Category                   |
+|------|----------------------------|
+| 0xFF | Reserved                   |
+| 0x00 | Generalized Controllers    |
+| 0x01 | Dimmable Lighting Control  |
+| 0x02 | Switched Lighting Control  |
+| 0x03 | Network Bridges            |
+| 0x04 | Irrigation Control         |
+| 0x05 | Climate Control            |
+| 0x06 | Pool and Spa Control       |
+| 0x07 | Sensors and Actuators      |
+| 0x08 | Home Entertainment         |
+| 0x09 | Energy Management          |
+| 0x0A | Built-in Appliance Control |
+| 0x0B | Plumbing                   |
+| 0x0C | Communication              |
+| 0x0D | Computer Control           |
+| 0x0E | Window Coverings           |
+| 0x0F | Access Control             |
+| 0x10 | Security, Health, Safety   |
+| 0x11 | Surveillance               |
+| 0x12 | Automotive                 |
+| 0x13 | Pet Care                   |
+| 0x14 | Toys                       |
+| 0x15 | Timekeeping                |
+| 0x16 | Holiday                    |
