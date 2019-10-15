@@ -7,3 +7,4 @@
   * [IM Button Events](Meaning-of-Byte-Types-&-Subtypes#im-button-events)
 * [Flags](Flags)
 * [All Link Records](All-Link-Records)
+* [Device Categories]()
